@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "skychanger",
+  "version": "${version}",
+  "name": "Sky Changer",
+  "description": "Zmieniaj niebo w Minecraft z poziomu GUI (klawisz K).",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.skychanger.SkyChangerClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
